@@ -1,7 +1,7 @@
 # Community Tulkun Pod (`SHOWCASE.md`)
 
 > A living ocean gallery of procedurally generated **Tulkun** leviathans swimming across GitHub profile READMEs.
-> Currently featuring **32 swimmers** roaming the GitHub sea.
+> Currently featuring **31 swimmers** roaming the GitHub sea.
 
 ---
 
@@ -23,7 +23,6 @@
 | <a href="https://github.com/hazhirlotfi"><img src="https://github.com/hazhirlotfi.png?size=64" width="36" height="36" style="border-radius:50%;" /><br/><strong>@hazhirlotfi</strong></a> | [`hazhirlotfi/hazhirlotfi`](https://github.com/hazhirlotfi/hazhirlotfi) | <a href="https://github.com/hazhirlotfi"><img src="https://raw.githubusercontent.com/hazhirlotfi/hazhirlotfi/output/tulkun/tulkun.gif" width="380" alt="@hazhirlotfi's Tulkun" /></a> |
 | <a href="https://github.com/httpsdluc"><img src="https://github.com/httpsdluc.png?size=64" width="36" height="36" style="border-radius:50%;" /><br/><strong>@httpsdluc</strong></a> | [`httpsdluc/httpsdluc`](https://github.com/httpsdluc/httpsdluc) | <a href="https://github.com/httpsdluc"><img src="https://raw.githubusercontent.com/httpsdluc/httpsdluc/output/tulkun/tulkun.gif" width="380" alt="@httpsdluc's Tulkun" /></a> |
 | <a href="https://github.com/imrichardwu"><img src="https://github.com/imrichardwu.png?size=64" width="36" height="36" style="border-radius:50%;" /><br/><strong>@imrichardwu</strong></a> | [`imrichardwu/imrichardwu`](https://github.com/imrichardwu/imrichardwu) | <a href="https://github.com/imrichardwu"><img src="https://raw.githubusercontent.com/imrichardwu/imrichardwu/output/tulkun/tulkun.gif" width="380" alt="@imrichardwu's Tulkun" /></a> |
-| <a href="https://github.com/KrrishSR4"><img src="https://github.com/KrrishSR4.png?size=64" width="36" height="36" style="border-radius:50%;" /><br/><strong>@KrrishSR4</strong></a> | [`KrrishSR4/KrrishSR4`](https://github.com/KrrishSR4/KrrishSR4) | <a href="https://github.com/KrrishSR4"><img src="https://raw.githubusercontent.com/KrrishSR4/KrrishSR4/output/tulkun/tulkun.gif" width="380" alt="@KrrishSR4's Tulkun" /></a> |
 | <a href="https://github.com/Lalitya31"><img src="https://github.com/Lalitya31.png?size=64" width="36" height="36" style="border-radius:50%;" /><br/><strong>@Lalitya31</strong></a> | [`Lalitya31/Lalitya31`](https://github.com/Lalitya31/Lalitya31) | <a href="https://github.com/Lalitya31"><img src="https://raw.githubusercontent.com/Lalitya31/Lalitya31/output/tulkun/tulkun.gif" width="380" alt="@Lalitya31's Tulkun" /></a> |
 | <a href="https://github.com/lightpillar-et"><img src="https://github.com/lightpillar-et.png?size=64" width="36" height="36" style="border-radius:50%;" /><br/><strong>@lightpillar-et</strong></a> | [`lightpillar-et/lightpillar-et`](https://github.com/lightpillar-et/lightpillar-et) | <a href="https://github.com/lightpillar-et"><img src="https://raw.githubusercontent.com/lightpillar-et/lightpillar-et/output/tulkun/tulkun.gif" width="380" alt="@lightpillar-et's Tulkun" /></a> |
 | <a href="https://github.com/Mzuhaibkhan"><img src="https://github.com/Mzuhaibkhan.png?size=64" width="36" height="36" style="border-radius:50%;" /><br/><strong>@Mzuhaibkhan</strong></a> | [`Mzuhaibkhan/Mzuhaibkhan`](https://github.com/Mzuhaibkhan/Mzuhaibkhan) | <a href="https://github.com/Mzuhaibkhan"><img src="https://raw.githubusercontent.com/Mzuhaibkhan/Mzuhaibkhan/output/tulkun/tulkun.gif" width="380" alt="@Mzuhaibkhan's Tulkun" /></a> |
@@ -41,6 +40,14 @@
 | <a href="https://github.com/YASSINE-azmi"><img src="https://github.com/YASSINE-azmi.png?size=64" width="36" height="36" style="border-radius:50%;" /><br/><strong>@YASSINE-azmi</strong></a> | [`YASSINE-azmi/YASSINE-azmi`](https://github.com/YASSINE-azmi/YASSINE-azmi) | <a href="https://github.com/YASSINE-azmi"><img src="https://raw.githubusercontent.com/YASSINE-azmi/YASSINE-azmi/output/tulkun/tulkun.gif" width="380" alt="@YASSINE-azmi's Tulkun" /></a> |
 | <a href="https://github.com/yoitsrayyan"><img src="https://github.com/yoitsrayyan.png?size=64" width="36" height="36" style="border-radius:50%;" /><br/><strong>@yoitsrayyan</strong></a> | [`yoitsrayyan/yoitsrayyan`](https://github.com/yoitsrayyan/yoitsrayyan) | <a href="https://github.com/yoitsrayyan"><img src="https://raw.githubusercontent.com/yoitsrayyan/yoitsrayyan/output/tulkun/tulkun.gif" width="380" alt="@yoitsrayyan's Tulkun" /></a> |
 | <a href="https://github.com/Yonamab"><img src="https://github.com/Yonamab.png?size=64" width="36" height="36" style="border-radius:50%;" /><br/><strong>@Yonamab</strong></a> | [`Yonamab/Yonamab`](https://github.com/Yonamab/Yonamab) | <a href="https://github.com/Yonamab"><img src="https://raw.githubusercontent.com/Yonamab/Yonamab/output/tulkun/tulkun.gif" width="380" alt="@Yonamab's Tulkun" /></a> |
+
+---
+
+## Registered Pod Members (First Swim Pending)
+
+These developers have integrated `git-tulkun` in their repositories and will appear in the live gallery as soon as their first scheduled workflow runs:
+
+- **[@KrrishSR4](https://github.com/KrrishSR4)** — [`KrrishSR4/KrrishSR4`](https://github.com/KrrishSR4/KrrishSR4)
 
 ---
 
