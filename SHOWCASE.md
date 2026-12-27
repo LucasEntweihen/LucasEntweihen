@@ -48,6 +48,7 @@
 These developers have integrated `git-tulkun` in their repositories and will appear in the live gallery as soon as their first scheduled workflow runs:
 
 - **[@KrrishSR4](https://github.com/KrrishSR4)** — [`KrrishSR4/KrrishSR4`](https://github.com/KrrishSR4/KrrishSR4)
+- **[@TheRaj71](https://github.com/TheRaj71)** — [`TheRaj71/TheRaj71`](https://github.com/TheRaj71/TheRaj71)
 
 ---
 
